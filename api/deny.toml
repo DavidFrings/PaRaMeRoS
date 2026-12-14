@@ -9,8 +9,8 @@ all-features = true
 yanked = "warn"
 # Exceptions only with a reason.
 ignore = [
-    { id = "RUSTSEC-2026-0138", reason = "diesel-async: unsound only in the MySQL backend; this crate uses PostgreSQL only; drop after diesel-async >= 0.9 upgrade" },
-    { id = "RUSTSEC-2024-0436", reason = "paste (unmaintained proc-macro) comes in via image -> exr/pulp and rav1e; no maintained release to move to" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained (no vulnerability); used directly and via diesel's chrono feature; migrating to time/jiff changes the JSON date format and is tracked separately" },
+    { id = "RUSTSEC-2026-0594", reason = "cookie 0.16 (via actix-web): only private cookies added after fork() are affected; this crate uses no PrivateJar and actix-web does not fork; no 0.16 fix available" },
 ]
 
 [licenses]
